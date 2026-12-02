@@ -1,6 +1,7 @@
 # iidxFindPatternApp
 
-[textage.cc](https://textage.cc/) から beatmania IIDX の譜面データを収集し、機械学習 (KMeans クラスタリング) で譜面の傾向パターンを発見するツール。今回はレベル10~12のみを対象としている。
+[textage.cc](https://textage.cc/) から beatmania IIDX の譜面データを収集し、機械学習 (KMeans クラスタリング) で譜面の傾向パターンを発見するツール。今回はレベル10~12のみを対象としている。\
+他のiidxのツールで他プレイヤーと比較と自身の得意分野を確認し、このツールで譜面傾向とランダムの選択を考えるみたいなイメージで作成している。
 
 ## 構成
 
